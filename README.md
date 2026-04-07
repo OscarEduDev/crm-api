@@ -1,6 +1,6 @@
 # API de Crm
 
-Backend desarrollado con NestJS para la gestión de clientes
+Backend desarrollado con NestJS para la gestión de tareas
 
 ---
 
